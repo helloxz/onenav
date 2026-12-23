@@ -1,5 +1,9 @@
 # OneNav
 
+**赞助商：** [WorkAider AI API 中转站｜首充即送 5 元额度](https://sass.huamiangan.ai/)
+
+[![微信图片_20261223143328_32_2774.png](https://img.rss.ink/2026/12/23/5IvZiSPz.png)](https://sass.huamiangan.ai/)
+
 OneNav 重构版 ZMark 现已发布，点此了解：[https://www.zmark.app](https://www.zmark.app/)
 
 ___
